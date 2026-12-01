@@ -38,6 +38,8 @@ sphinx:
     - sphinxext.opengraph
   config:
     html_baseurl: https://allendowney.github.io/ProbablyOverthinkingIt/
+    # static pages copied as is: the root redirect (with a canonical link) and pointers for retired pages
+    html_extra_path: [_extra]
     sitemap_url_scheme: "{link}"
     sitemap_excludes: [genindex.html, search.html, overton_irt.html, proteins.html]
     ogp_site_url: https://allendowney.github.io/ProbablyOverthinkingIt/
