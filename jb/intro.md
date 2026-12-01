@@ -14,6 +14,8 @@ And if you read these notebooks, and you want to get the book, you can order fro
 
 If you like *Probably Overthinking It*, you'll like my book in progress, [*You Would Choose Now*](https://allendowney.com/ywcn), which uses decades of survey data to track changing attitudes in the United States. The early access edition is available now.
 
+If you want to learn to do the kind of data analysis in this book, [*Elements of Data Science*](https://greenteapress.com/wp/elements-of-data-science/?from=poi) is an introduction for people with no programming experience. It's free to read online, and the PDF and EPUB are on LeanPub.
+
 
 ## Chapters
 

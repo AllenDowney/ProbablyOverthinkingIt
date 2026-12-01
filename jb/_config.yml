@@ -10,6 +10,9 @@ repository:
 html:
   use_repository_button: true
   baseurl: https://allendowney.github.io/ProbablyOverthinkingIt/
+  # page-view counter (greenteapress.com/gh.gif, counted from its access logs; GreenTeaPress Task 15)
+  extra_footer: |
+    <script>new Image().src="https://greenteapress.com/gh.gif?u="+encodeURIComponent(location.href)+"&r="+encodeURIComponent(document.referrer)</script>
 
 parse:
   # myst_extended_syntax: true  # instead enable individual features below

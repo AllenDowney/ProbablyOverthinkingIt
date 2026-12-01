@@ -5,6 +5,8 @@ This site contains the Jupyter notebooks I used in my preparation of *[Probably 
 If you've read the book and you want to know how the analysis works, this is the place.
 And if you read these notebooks, and you want to get the book, you can order from [Bookshop.org](https://bookshop.org/a/98697/9780226822587) and [Amazon](https://amzn.to/3Kp629E) (affiliate links).
 
+If you want to learn to do the kind of data analysis in this book, [*Elements of Data Science*](https://greenteapress.com/wp/elements-of-data-science/?from=poi) is an introduction for people with no programming experience. It's free to read online, and the PDF and EPUB are on LeanPub.
+
 Before you read these notebooks, please keep in mind:
 
 * There is some explanatory text in the notebooks, but some of the examples will not make sense until you have read the corresponding chapter in the book.
