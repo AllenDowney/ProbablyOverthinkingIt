@@ -5,7 +5,7 @@ on:
     branches: [book]
   pull_request:
   schedule:
-    # Run every Sunday
+    # Run on the first of every month
     - cron: "0 0 1 * *"
   workflow_dispatch:
 
@@ -17,13 +17,13 @@ jobs:
       matrix:
         # don't test on macos until it can install pytables
         os: [ubuntu-latest, windows-latest]
-        python-version: [3.8]
+        python-version: ["3.12"]
 
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v4
 
       - name: Set up Python ${{ matrix.python-version }}
-        uses: actions/setup-python@v2
+        uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python-version }}
 
