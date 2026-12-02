@@ -3,6 +3,7 @@
 This site contains the Jupyter notebooks I used in my preparation of *[Probably Overthinking It: How to Use Data to Answer Questions, Avoid Statistical Traps, and Make Better Decisions](https://greenteapress.com/wp/probably-overthinking-it/)*.
 
 If you've read the book and you want to know how the analysis works, this is the place.
+You can read the notebooks, with their figures, on the [companion site](https://allendowney.github.io/ProbablyOverthinkingIt/), or run them on Colab with the links below.
 And if you read these notebooks, and you want to get the book, you can order from [Bookshop.org](https://bookshop.org/a/98697/9780226822587) and [Amazon](https://amzn.to/3Kp629E) (affiliate links).
 
 If you want to learn to do the kind of data analysis in this book, [*Elements of Data Science*](https://greenteapress.com/wp/elements-of-data-science/?from=poi) is an introduction for people with no programming experience. It's free to read online, and the PDF and EPUB are on LeanPub.
@@ -41,7 +42,7 @@ Before you read these notebooks, please keep in mind:
 [Run the code that prepares the NSFG data](https://colab.research.google.com/github/AllenDowney/ProbablyOverthinkingIt/blob/book/notebooks/nsfg_clean.ipynb)
 
 
-**Chapter 5: Bettter Than New**
+**Chapter 5: Better Than New**
 
 [Run the code on Colab](https://colab.research.google.com/github/AllenDowney/ProbablyOverthinkingIt/blob/book/notebooks/nbue.ipynb)
 
