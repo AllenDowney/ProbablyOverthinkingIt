@@ -1,11 +1,18 @@
 """Report Jupyter Book cell tags in chapter notebooks and flag mismatches.
 
-Convention (see PROJECT_BOARD.md, Task 6):
-    figure output           -> hide-input
+Convention for every notebook on the book site (chapters and examples): the
+code is collapsed so the text reads straight through, but it stays online
+behind a toggle. Choose the tag by what the cell outputs:
+    figure output           -> hide-input   (code collapsed, output shown)
     table output            -> hide-input
-    other text output       -> hide-cell
+    other text output       -> hide-cell    (code and output collapsed)
     no output (setup)       -> hide-cell
-    plumbing                -> remove-cell
+    plumbing                -> remove-cell  (not on the page at all)
+Prefer hide over remove. Use remove-cell only for cells with no value to
+readers: Colab/install boilerplate, download(...), print-only savefig. Leave a
+cell untagged only when it's short code the text walks through.
+
+The classification reads saved outputs, so run the notebook before checking it.
 
 By default this script only reports. With --apply, it writes the expected tag
 on each code cell of the jupytext .md version (other tags are kept); review the

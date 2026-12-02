@@ -4,6 +4,7 @@
 # Build the Jupyter book version
 
 # copy the notebooks
+# New notebooks: tag code cells first (convention in check_tags.py; `python jb/check_tags.py --examples`)
 cp ../notebooks/gaussian.ipynb .
 cp ../notebooks/inspection.ipynb .
 cp ../notebooks/preston.ipynb .
